@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduGuide AI</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+header {
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #2e59d9;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #333;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #666;
+}
+
+.btn {
+    background: #1cc88a;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+footer {
+    background: #2e59d9;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>EduGuide AI</h2>
+    <p>Smart Career & Learning Assistant</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Your AI Career Partner</h1>
+    <p>Get personalized career guidance, skill roadmap & exam strategy powered by AI.</p>
+    <button class="btn" onclick="startTest()">Start Free Assessment</button>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>AI Career Guidance</h3>
+        <p>Get career suggestions based on your interests & skills.</p>
+    </div>
+
+    <div class="card">
+        <h3>Skill Assessment</h3>
+        <p>Take smart tests to analyze your strengths.</p>
+    </div>
+
+    <div class="card">
+        <h3>Learning Roadmap</h3>
+        <p>Receive a step-by-step roadmap for success.</p>
+    </div>
+
+    <div class="card">
+        <h3>AI Chatbot</h3>
+        <p>Ask doubts and get instant AI support.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 EduGuide AI | Developed by BCA AI Student Akash verma
+</footer>
+
+<script>
+function startTest() {
+    alert("Assessment Feature Coming Soon!");
+}
+</script>
+
+</body>
+</html>
